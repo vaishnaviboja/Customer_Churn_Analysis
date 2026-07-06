@@ -1,0 +1,11 @@
+CustomerID,Name,Age,Gender,Activity,Engagement,MonthlyCharges,Tenure,Churn
+101,Alice,25,Female,15,80,500,12,No
+102,Bob,30,Male,2,20,700,3,Yes
+103,Charlie,28,Male,20,90,600,24,No
+104,David,35,Male,1,15,800,2,Yes
+105,Emma,26,Female,18,85,550,18,No
+106,Fiona,40,Female,10,60,650,10,No
+107,George,32,Male,3,25,720,4,Yes
+108,Helen,29,Female,17,88,580,20,No
+109,Ivan,45,Male,2,18,750,1,Yes
+110,Julia,27,Female,19,92,530,22,No
